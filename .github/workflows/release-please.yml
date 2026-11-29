@@ -14,6 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: googleapis/release-please-action@v4
+        id: release
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
+      - uses: yusufaf/release-credits@3ea580c12ecd9b99144ea42a08b0fe2fd7e1cba7 # v1.0.1
+        continue-on-error: true
+        if: steps.release.outputs.releases_created == 'true'
+        with:
+          release-outputs: ${{ toJSON(steps.release.outputs) }}
+          token: ${{ github.token }}
