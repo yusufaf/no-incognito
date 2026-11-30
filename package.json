@@ -5,7 +5,8 @@
   "type": "module",
   "description": "Disable private browsing in Firefox and Zen Browser: a WebExtension that closes private windows and a Zen mod that hides the menu entries.",
   "license": "MIT",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "bun@1.4.5",
+  "trustedDependencies": [],
   "engines": {
     "node": ">=22.12"
   },
