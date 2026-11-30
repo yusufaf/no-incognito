@@ -45,6 +45,8 @@ So with Sine you don't need the extension, which is useful on Zen since release 
 
 ## Development
 
+Needs [Bun](https://bun.com) and Node 22.12+. Bun installs packages and runs scripts; Node runs Vitest and web-ext.
+
 ```
 bun install
 bun run test     # vitest
