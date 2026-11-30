@@ -46,11 +46,11 @@ So with Sine you don't need the extension, which is useful on Zen since release 
 ## Development
 
 ```
-pnpm install
-pnpm test     # vitest
-pnpm lint     # web-ext lint
-pnpm start    # run in a temporary Firefox profile
-pnpm build    # zip into dist/
+bun install
+bun run test     # vitest
+bun run lint     # web-ext lint
+bun run start    # run in a temporary Firefox profile
+bun run build    # zip into dist/
 ```
 
 Commits follow [Conventional Commits](https://www.conventionalcommits.org); releases are cut by release-please.
