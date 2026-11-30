@@ -23,11 +23,6 @@ jobs:
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version-file: package.json
-      - uses: actions/cache@v6
-        with:
-          path: ~/.bun/install/cache
-          key: bun-${{ runner.os }}-${{ hashFiles('bun.lock') }}
-          restore-keys: bun-${{ runner.os }}-
       # --frozen-lockfile alone passes when bun.lock is missing (it installs
       # unlocked) and misses some kinds of drift, so check both first.
       - name: Check bun.lock is committed and current
